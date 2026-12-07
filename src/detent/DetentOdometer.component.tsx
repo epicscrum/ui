@@ -21,7 +21,7 @@ import {
   DETENT_SNAPPY_SPRING,
   useDetentSupported,
   usePrefersReducedMotion,
-} from "./DetentMorphLabel.component";
+} from "./DetentMorphLabel.component.js";
 
 /** What the odometer may show. There is intentionally no currency unit. */
 export type OdometerUnit = "km" | "count";
